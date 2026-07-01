@@ -16,3 +16,8 @@ Alief Achmad
 ## NIM
 
 04221078
+
+## Praktik 3
+
+- Membuat branch develop
+- Berpindah ke branch develop
